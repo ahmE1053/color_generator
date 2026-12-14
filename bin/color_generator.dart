@@ -22,7 +22,7 @@ void writeFile(ColorsModel colorsModel) {
   buffer.writeln("// DO NOT EDIT. This is code generated via package color_generator");
   buffer.writeln();
   buffer.writeln(
-    '''import 'package:flutter/material.dart';
+    '''import 'package:material_ui/material_ui.dart';
 
 class AppColors extends ThemeExtension<AppColors> {
   const AppColors._({
